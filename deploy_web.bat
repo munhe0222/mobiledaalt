@@ -9,7 +9,7 @@ if exist .git rmdir /s /q .git
 git init -q -b gh-pages
 git add -A
 git commit -q -m "Вэб хувилбар шинэчлэв"
-git push -f https://github.com/munhe0222/mobile.git gh-pages
+git push -f https://munhe0222@github.com/munhe0222/mobile.git gh-pages
 rmdir /s /q .git
 cd ..\..
 echo.
