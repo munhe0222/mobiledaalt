@@ -1,0 +1,32 @@
+name: hoolgo
+description: "ХоолГо - Дархан хотын хоол захиалгын апп (бие даалтын ажил)"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Утасны GPS байршил авах
+  geolocator: ^14.0.0
+  # Газрын зураг харуулах (OpenStreetMap / Esri)
+  flutter_map: ^8.3.0
+  latlong2: ^0.9.1
+  # Интернэтээс хаяг, хоолны зураг авах
+  http: ^1.5.0
+  shared_preferences: ^2.5.6
+  qr_flutter: ^4.1.0
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  # Хоолны зургууд
+  assets:
+    - assets/images/
